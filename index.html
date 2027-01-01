@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GQ Life · Studio week</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="view.ts"></script>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><svg
+          viewBox="0 0 32 32"
+          width="30"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+        >
+          <circle cx="16" cy="16" r="13" />
+          <path d="M9 16l5 5 10-11" /></svg
+        >GQ Life</strong
+      ><span>Studio week</span><button id="reset">Reset demo</button>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <div class="kicker" id="label"></div>
+          <h1 id="heading"></h1>
+        </div>
+        <button class="primary" id="add">＋ Add task</button>
+      </div>
+      <nav aria-label="Studio week"></nav>
+      <p id="notice" role="status"></p>
+      <div class="layout">
+        <aside>
+          <section class="summary">
+            <svg class="vase" viewBox="0 0 320 138" aria-hidden="true">
+              <circle cx="248" cy="68" r="54" fill="#d5c5eb" />
+              <path fill="#837296" d="M0 120Q56 49 148 85T320 66V138H0Z" />
+              <path fill="#544465" d="M0 93Q75 124 170 100T320 107V138H0Z" />
+              <ellipse cx="154" cy="123" rx="114" ry="7" fill="#352a40" />
+              <path
+                fill="#e6dfc8"
+                d="M121 13h49c-6 15-8 28 4 36q43 31 4 73h-65q-37-42 5-73c12-8 10-21 3-36"
+              />
+              <path
+                d="M112 54q34 14 67 0m-79 20q44 16 91 0m-91 11q44 16 91 0m-85 24q36 10 79 0"
+                fill="none"
+                stroke="#90859a"
+                stroke-width="4"
+              />
+              <ellipse cx="145" cy="13" rx="25" ry="4" fill="#968274" />
+              <path
+                fill="#c3cf96"
+                d="M174 76h78q-3 34-22 45h-35q-19-11-21-45"
+              />
+              <ellipse cx="213" cy="76" rx="39" ry="6" fill="#808957" />
+              <path fill="#b59bca" d="M52 93h70l-9 29H62Z" />
+              <ellipse cx="87" cy="93" rx="35" ry="4" fill="#725c85" />
+            </svg>
+            <div class="inset">
+              <div class="kicker" id="kind"></div>
+              <h2 id="progress"></h2>
+              <progress
+                max="10"
+                value="3"
+                aria-label="Tasks completed"
+              ></progress>
+              <p id="next"></p>
+            </div>
+          </section>
+          <section class="inset hint">
+            <h2>One day at a time</h2>
+            <p>
+              Use the arrow beside a task to move it for this date only.
+              Tomorrow’s routine stays intact.
+            </p>
+            <small>Fictional data · Local only</small>
+          </section>
+        </aside>
+        <div class="day-blocks"></div>
+      </div>
+    </main>
+    <dialog aria-labelledby="action">
+      <form>
+        <h2 id="action"></h2>
+        <p id="context"></p>
+        <label
+          >Task<input
+            name="title"
+            required
+            maxlength="80"
+            autocomplete="off" /></label
+        ><label>Time block<select name="block"></select></label
+        ><label
+          >Repeat<select name="repeat">
+            <option value="once">Once</option>
+            <option value="daily">Daily</option>
+            <option value="weekly">Weekly</option>
+          </select></label
+        >
+        <footer>
+          <button type="button" id="cancel">Cancel</button
+          ><button class="primary" id="confirm">Save</button>
+        </footer>
+      </form>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,318 @@
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+h1,
+h2 {
+  font-family: inherit;
+}
+header,
+main {
+  width: min(1080px, 92%);
+  margin: auto;
+}
+header,
+header strong,
+.intro,
+.title,
+.task,
+.task label,
+footer,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+header {
+  height: 78px;
+  border-bottom: 1px solid var(--line);
+}
+header strong {
+  font-size: 22px;
+  letter-spacing: -0.8px;
+}
+header svg {
+  color: var(--main);
+}
+header span {
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+}
+header span,
+#reset,
+.title span,
+small,
+.hint p,
+dialog p,
+#next,
+#notice {
+  font-size: 14px;
+  color: var(--muted);
+}
+#reset,
+.title small {
+  margin-left: auto;
+}
+button:hover {
+  background: var(--soft);
+}
+.intro {
+  justify-content: space-between;
+  margin: 28px 0 22px;
+}
+.kicker {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+  font-weight: 650;
+}
+h1,
+h2 {
+  margin-top: 5px;
+}
+.primary {
+  padding: 0 20px;
+  background: var(--main);
+  color: var(--on-main);
+  font-weight: 650;
+  white-space: nowrap;
+}
+.primary:hover {
+  background: var(--main-hover);
+}
+nav {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+nav button {
+  padding: 9px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 13px;
+  background: var(--surface);
+  border: 1px solid transparent;
+}
+nav b {
+  display: inline-block;
+  font-size: 17px;
+  margin-left: 9px;
+  color: var(--ink);
+}
+[aria-pressed="true"] {
+  background: var(--lilac-tint);
+  color: var(--accent-ink);
+  border-color: var(--main);
+}
+#notice:not(:empty) {
+  margin-top: 18px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28%;
+  gap: 24px;
+  margin: 24px 0 60px;
+}
+aside {
+  grid-column: 2;
+  grid-row: 1;
+}
+.summary {
+  overflow: hidden;
+  background: var(--lilac-tint);
+  border-radius: 16px;
+}
+.vase {
+  display: block;
+  width: 100%;
+  background: #a698b6;
+}
+.inset {
+  padding: 23px;
+}
+progress {
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  margin: 16px 0;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #544664;
+  display: block;
+}
+progress::-webkit-progress-bar {
+  background: #544664;
+}
+progress::-webkit-progress-value {
+  background: var(--main);
+}
+progress::-moz-progress-bar {
+  background: var(--main);
+}
+.hint {
+  margin-top: 12px;
+}
+.hint h2,
+.title h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.hint p {
+  margin: 8px 0 18px;
+}
+small,
+.title span {
+  font-size: 13px;
+}
+.hint small {
+  color: var(--quiet);
+}
+.title {
+  padding: 17px 22px;
+  background: var(--raised);
+}
+.current-block .title {
+  background: var(--lilac-tint);
+}
+.current-block h2,
+.title small {
+  color: var(--accent-ink);
+}
+.task {
+  margin: 0 12px 0 22px;
+  min-height: 50px;
+}
+.task + .task {
+  border-top: 1px solid var(--line);
+}
+.task label {
+  cursor: pointer;
+  flex: 1;
+  min-height: 44px;
+  padding: 5px 0;
+}
+input[type="checkbox"] {
+  height: 18px;
+  width: 18px;
+  flex: none;
+  cursor: pointer;
+  margin: 0;
+}
+input:checked + span {
+  color: var(--quiet);
+  text-decoration: line-through;
+}
+.carry {
+  color: #e4c791;
+}
+.task button {
+  color: var(--accent-ink);
+  font-size: 20px;
+}
+dialog {
+  width: min(390px, 95%);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 26px;
+}
+dialog::backdrop {
+  background: #000a;
+}
+dialog p {
+  margin: 7px 0 20px;
+}
+dialog label {
+  display: block;
+  font-size: 14px;
+  margin: 12px 0;
+}
+dialog input,
+select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: var(--raised);
+  font: inherit;
+  margin-top: 5px;
+  border-radius: 8px;
+  color: inherit;
+}
+footer {
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+@media (max-width: 800px) {
+  .layout {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+  }
+  .hint,
+  .vase,
+  header span {
+    display: none;
+  }
+  .inset {
+    padding: 16px 20px;
+  }
+  progress {
+    margin: 9px 0;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  nav b {
+    display: block;
+    margin: 0;
+  }
+  nav {
+    gap: 4px;
+  }
+  nav button {
+    padding: 4px 0;
+  }
+  .title {
+    padding: 12px 15px;
+    display: grid;
+    gap: 1px;
+    grid-template-columns: 1fr auto;
+  }
+  .title small {
+    grid-row: 1/3;
+    grid-column: 2;
+  }
+  .task {
+    margin: 0 5px 0 15px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0;
+    padding: 7px 0;
+  }
+  .task label {
+    min-height: 30px;
+    padding: 0;
+    gap: 10px;
+  }
+  .task small {
+    margin-left: 28px;
+    font-size: 12px;
+  }
+  .task button {
+    grid-row: 1/3;
+    grid-column: 2;
+  }
+  .primary {
+    padding: 0 12px;
+    font-size: 14px;
+  }
+  header {
+    height: 62px;
+  }
+  .intro {
+    margin: 16px 0;
+  }
+}

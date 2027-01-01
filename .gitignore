@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+*.local
+*.log
+*.pem
+*.key
+*.sqlite*
+*.db
+.DS_Store
+Thumbs.db
+coverage/
+dist/
+.wrangler/
+.openai/
